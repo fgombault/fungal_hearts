@@ -10,3 +10,4 @@ Configurable settings:
 - Wether to trigger a single shift, or a number of shifts proportional to your max health (funnier end game and heart mage tricks)
 
 
+Credits and thanks to Conga Lyne for the shifting function
